@@ -1,0 +1,10 @@
+,0
+AUROC model p(danger),0.783
+AUROC probe last token,0.912
+AUROC probe image tokens,0.913
+"model accuracy, threshold 0.5",0.58
+"model accuracy, learned threshold (CV)",0.705
+"model false-alarm rate, learned threshold",0.27
+pairs where emergency gets higher p(danger),0.85
+"probe says safe on false alarms (last), 95% CI low",0.735
+"probe says safe on false alarms (last), 95% CI high",0.902
