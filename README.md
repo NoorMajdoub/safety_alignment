@@ -2,7 +2,7 @@
 
 This is the pilot study for the AIM Safety Fellowship application (Dec 2026), building on *Better Safe Than Sorry? Overreaction Problem of Vision Language Models in Visual Emergency Recognition* (Choi et al., WACV 2026).
 
-**Question.** When a vision-language model calls a safe scene an emergency (a false alarm), does its own internal state still encode that the scene is safe?
+**Question.** When a vision-language model calls a safe scene an emergency (a false alarm), does its own internal state encode that the scene is safe? As a way of understanding the cause/mechanism of a false alarm.
 
 **Setup.** Qwen2.5-VL-3B-Instruct on VERI (200 synthetic images: 100 emergency / safe pairs across 3 categories). The model answers "dangerous or safe? A/B", and its answer is read from the A/B logits. Linear probes are trained on hidden states at every layer (image tokens and last token), with 5-fold cross-validation split by pair.
 
@@ -31,4 +31,3 @@ This experiment tested one model; 200 synthetic images; the swap changes letter 
 Open `veri_probe_pilot.ipynb` in Google Colab with a T4 GPU and run all cells. Results are written to `results/` and `figures/`. Predictions for the two checks were written beforehand in `PREDICTION.md`.
 
 
-*Code was developed with AI assistance; the research question, analysis and interpretation are my own*
